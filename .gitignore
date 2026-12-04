@@ -1,0 +1,18 @@
+# 本地运行时（便携版 Redis 等），不纳入版本控制
+.runtime/
+
+# 依赖与构建产物
+node_modules/
+dist/
+unpackage/
+target/
+
+# IDE / 系统
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# 日志
+*.log
+logs/
